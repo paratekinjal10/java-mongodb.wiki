@@ -12,7 +12,5 @@
 |   **Department**   |   DOE PS   |  **SME/Author**  |	Tanvi Narkhede / Abinash Mohapatra  |
 |   **Document Location**   |   DOE SharePoint   |  **Document Type**  |  Internal  |
 |   **Document Status**   |   Complete   |    |    |
-|      |      |    |	  |
-|      |      |    |	  |
-|      |      |    |	  |
+
 
