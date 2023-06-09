@@ -1,4 +1,4 @@
-![logo](https://drive.google.com/file/d/1-SepGIcRZMWlyT2TaWZIFPqYsrlU9Zx8/view?usp=sharing)
+![logo](https://drive.google.com/file/d/1-SepGIcRZMWlyT2TaWZIFPqYsrlU9Zx8/view)
 
 # Sirius360 Application User Document
 
