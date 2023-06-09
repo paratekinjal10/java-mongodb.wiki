@@ -1,4 +1,5 @@
-![logo](https://drive.google.com/file/d/1-SepGIcRZMWlyT2TaWZIFPqYsrlU9Zx8/edit)
+
+<p style="text-align:center;"><img src="https://drive.google.com/file/d/1-SepGIcRZMWlyT2TaWZIFPqYsrlU9Zx8/edit" alt="Logo"></p>
 # Sirius360 Application User Document
 
 
