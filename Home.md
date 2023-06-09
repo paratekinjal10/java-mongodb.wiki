@@ -4,7 +4,7 @@
 
 
 
-## Document Tracking Information
+|  |  **Document Tracking Information**  |  |  |
 |----------|----------|----------|----------|
 |   **Subject**   |   Sirius360 User Guide   |  **Number**  |  2.0.0  |
 |   **Effective Date**   |   yes   |  **Supersedes**  |    |
